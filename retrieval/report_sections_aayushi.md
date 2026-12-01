@@ -6,7 +6,7 @@ Everything below is from runs that actually happened, except where marked [TODO]
 
 ## System implemented so far: data and retrieval
 
-**Data preparation.** We loaded all three HealthVer splits (14,330 claim–evidence pairs). HealthVer labels each claim–evidence *pair*, not each claim, so we grouped the test split by claim. This gives 230 unique test claims and 1,823 pairs (727 Neutral, 671 Supports, 425 Refutes). Each test claim has 7.4 annotated passages on average (1 to 18).
+**Data preparation.** We loaded all three HealthVer splits (14,330 claim–evidence pairs). HealthVer labels each claim–evidence *pair*, not each claim, so we grouped the test split by claim. This gives 230 unique test claims and 1,823 pair rows (727 Neutral, 671 Supports, 425 Refutes); 129 rows are exact repeats, leaving 1,694 unique claim–passage pairs, and no repeated pair has contradictory labels. Each test claim has 7.4 annotated passages on average (1 to 18).
 
 The main thing we found is that evidence for the same claim often disagrees. Only 93 of the 230 test claims have a single label across all their passages. 70 claims have at least one Supports and at least one Refutes passage. So the conflicting-evidence case raised in the feedback is not a rare edge case we need to construct; it is about 30% of the test set.
 

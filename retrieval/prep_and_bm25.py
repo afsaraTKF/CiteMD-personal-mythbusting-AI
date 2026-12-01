@@ -93,8 +93,13 @@ def main(args):
     test["cid"] = test["claim"].map(cid_of)
     pairs = test[["cid", "claim", "pid", "evidence", "label"]]
     pairs.to_csv(os.path.join(args.out_dir, "test_pairs.csv"), index=False)
-    sample = (pairs.groupby("label", group_keys=False)
-                   .apply(lambda d: d.sample(min(len(d), args.sample_per_label), random_state=42)))
+    # dedupe identical claim-passage pairs (HealthVer has 129 repeated rows), then sample per label.
+    # (groupby().apply() drops the grouping column in pandas >= 3, so sample explicitly.)
+    uniq = pairs.drop_duplicates(["cid", "pid", "label"])
+    sample = pd.concat([uniq[uniq["label"] == lab].sample(min((uniq["label"] == lab).sum(), args.sample_per_label),
+                                                          random_state=42)
+                        for lab in sorted(uniq["label"].unique())], ignore_index=True)
+    assert "label" in sample.columns and not sample.duplicated(["cid", "pid"]).any()
     sample.to_csv(os.path.join(args.out_dir, "test_pairs_sample.csv"), index=False)
 
     # ---- BM25 ----
