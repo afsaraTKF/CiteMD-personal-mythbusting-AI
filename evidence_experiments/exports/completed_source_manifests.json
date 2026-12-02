@@ -1,0 +1,20 @@
+{
+  "rag": {
+    "complete": true,
+    "n": 920,
+    "predictions_sha256": "b2f246ad58ea7b44bd301a540b4ec0d8d828ea28be87095e24c993e09bffe3f1",
+    "slurm_job_id": "25377626"
+  },
+  "noise": {
+    "complete": true,
+    "n": 619,
+    "predictions_sha256": "ffcde74f739b04765aa6cfdad25ea62f53781f23987774619e649204866089c6",
+    "slurm_job_id": "25377826"
+  },
+  "stance": {
+    "complete": true,
+    "n": 3922,
+    "predictions_sha256": "6fcd3e6ed1a73093e6ad391d8dc2cf5aa1244013a78f8ba5c589e331c1c8d794",
+    "slurm_job_id": "25377825"
+  }
+}

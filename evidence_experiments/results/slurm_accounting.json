@@ -1,0 +1,76 @@
+{
+  "jobs": {
+    "preflight": "25373980",
+    "rag": "25377626",
+    "stance": "25377825",
+    "noise": "25377826",
+    "ablation": "25377827",
+    "nli": "25377828"
+  },
+  "records": [
+    {
+      "JobID": "25373980",
+      "JobName": "citemd_evidence_check",
+      "State": "COMPLETED",
+      "ExitCode": "0:0",
+      "ElapsedRaw": "49",
+      "AllocTRES": "billing=8,cpu=8,mem=32G,node=1"
+    },
+    {
+      "JobID": "25377626",
+      "JobName": "citemd_evidence",
+      "State": "COMPLETED",
+      "ExitCode": "0:0",
+      "ElapsedRaw": "603",
+      "AllocTRES": "billing=8,cpu=8,gres/gpu=1,mem=96G,node=1"
+    },
+    {
+      "JobID": "25377825",
+      "JobName": "citemd_stance",
+      "State": "COMPLETED",
+      "ExitCode": "0:0",
+      "ElapsedRaw": "953",
+      "AllocTRES": "billing=8,cpu=8,gres/gpu=1,mem=96G,node=1"
+    },
+    {
+      "JobID": "25377826",
+      "JobName": "citemd_noise",
+      "State": "COMPLETED",
+      "ExitCode": "0:0",
+      "ElapsedRaw": "425",
+      "AllocTRES": "billing=8,cpu=8,gres/gpu=1,mem=96G,node=1"
+    },
+    {
+      "JobID": "25377827",
+      "JobName": "citemd_ablation",
+      "State": "COMPLETED",
+      "ExitCode": "0:0",
+      "ElapsedRaw": "443",
+      "AllocTRES": "billing=8,cpu=8,gres/gpu=1,mem=96G,node=1"
+    },
+    {
+      "JobID": "25377828",
+      "JobName": "citemd_nli",
+      "State": "COMPLETED",
+      "ExitCode": "0:0",
+      "ElapsedRaw": "36",
+      "AllocTRES": "billing=8,cpu=8,gres/gpu=1,mem=96G,node=1"
+    },
+    {
+      "JobID": "25379093",
+      "JobName": "citemd_analysis",
+      "State": "COMPLETED",
+      "ExitCode": "0:0",
+      "ElapsedRaw": "12",
+      "AllocTRES": "billing=2,cpu=2,mem=8G,node=1"
+    }
+  ],
+  "command": [
+    "sacct",
+    "-X",
+    "-j",
+    "25373980,25377626,25377825,25377826,25377827,25377828,25379093",
+    "--format=JobID,JobName,State,ExitCode,ElapsedRaw,AllocTRES",
+    "-P"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "model": "MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli",
+  "revision": "b3546ea6b0346eb6f8d5d68b13c7dc6d0376b3d7",
+  "n": 3922,
+  "input_sha256": "ae1677e9b39f7d40b53caf30d93709715581c12fe645b45f167aee2010aee3f4",
+  "model_manifest_sha256": "2d6a74c15f55941fdfda29a827c384b62753ebe1c47b4728d4a0c64315f57b00",
+  "source_sha256": {
+    "run_nli.py": "c3ac12eff9a9c1c4cfb188c2dea29fff3188af8cd0c4a0cf680cdd7061c9bd4a",
+    "common.py": "0bc8dd4e48e38ef449c4c3ea0a4222943a38d7750948b53c99e61312a1ab5038"
+  },
+  "premise": "passage",
+  "hypothesis": "claim",
+  "max_length": 512,
+  "truncation": "only_first",
+  "batch_size": 32,
+  "dtype": "float16",
+  "device": "cuda",
+  "complete": true,
+  "python": "3.13.5",
+  "versions": {
+    "torch": "2.14.0",
+    "transformers": "5.22.2",
+    "tokenizers": "0.23.3"
+  },
+  "slurm_job_id": "25377828",
+  "hostname": "gh102.hpc.nyu.edu",
+  "gpu": "NVIDIA H200, 143771 MiB, 610.43.02",
+  "id2label": {
+    "0": "entailment",
+    "1": "neutral",
+    "2": "contradiction"
+  },
+  "load_seconds": 2.6461843650322407,
+  "predictions_sha256": "cc22f8502d5dba9d25fbe8af69951f3724528537be151a02c643a124371ea698",
+  "total_seconds": 8.44851100584492,
+  "generation_seconds": 5.802327138837427,
+  "truncated_pairs": 0
+}

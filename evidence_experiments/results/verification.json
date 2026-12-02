@@ -1,0 +1,61 @@
+{
+  "verified": true,
+  "verified_at_utc": "2026-12-02T06:51:36.744348+00:00",
+  "stages": {
+    "rag": {
+      "n": 920,
+      "invalid": 0,
+      "job_id": "25377626"
+    },
+    "stance": {
+      "n": 3922,
+      "invalid": 0,
+      "job_id": "25377825"
+    },
+    "noise": {
+      "n": 619,
+      "invalid": 1,
+      "job_id": "25377826"
+    },
+    "ablation": {
+      "n": 530,
+      "invalid": 1,
+      "job_id": "25377827"
+    },
+    "nli": {
+      "n": 3922,
+      "invalid": 0,
+      "job_id": "25377828"
+    }
+  },
+  "independent_metric_tables_checked": 159,
+  "exports": {
+    "llm_stance.csv": 3349,
+    "llm_stance_all3922.csv": 3922,
+    "nli_stance_pinned.csv": 3349,
+    "nli_stance_pinned_all3922.csv": 3922,
+    "rag_bm25.csv": 230,
+    "rag_clean.csv": 183,
+    "rag_conflict_1S1R.csv": 70,
+    "rag_dense.csv": 230,
+    "rag_gold.csv": 230,
+    "rag_matched_no_evidence.csv": 230,
+    "rag_noise_hard.csv": 183,
+    "rag_noise_random.csv": 183
+  },
+  "frozen_inputs_verified": true,
+  "raw_outputs_reparsed": true,
+  "exact_message_whitelist_verified": true,
+  "all_scheduler_jobs_completed_exit_zero": true,
+  "historical_baseline_modified": false,
+  "upstream_nli_revision_unknown": true,
+  "evaluation_target": "Annotated passage stances and combined claim-level evidence profiles",
+  "artifact_hash_exclusions": [
+    "local/",
+    "work/",
+    "__pycache__/",
+    "checksums.json",
+    "logs/analysis-*.log (live postprocessor stdout)"
+  ],
+  "note": "Verified execution, input/output integrity, exact prompts, and independently recomputed evidence-label metrics."
+}

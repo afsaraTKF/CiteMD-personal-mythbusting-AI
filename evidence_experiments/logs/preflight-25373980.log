@@ -1,0 +1,22 @@
+{
+  "rag": {
+    "n": 920,
+    "max_prompt_tokens": 1255,
+    "reserved_output_tokens": 512
+  },
+  "stance": {
+    "n": 3922,
+    "max_prompt_tokens": 395,
+    "reserved_output_tokens": 256
+  },
+  "noise": {
+    "n": 619,
+    "max_prompt_tokens": 808,
+    "reserved_output_tokens": 512
+  },
+  "ablation": {
+    "n": 530,
+    "max_prompt_tokens": 327,
+    "reserved_output_tokens": 4096
+  }
+}

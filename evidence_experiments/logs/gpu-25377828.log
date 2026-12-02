@@ -1,0 +1,184 @@
+Tue Dec  1 23:32:17 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.43.02              KMD Version: 610.43.02     CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA H200                    On  |   00000000:B9:00.0 Off |                    0 |
+| N/A   28C    P0             77W /  700W |       0MiB / 143771MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+/tmp/citemd-evidence-25377828/env/lib/python3.13/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Loading weights:   0%|          | 0/394 [00:00<?, ?it/s]Loading weights: 100%|██████████| 394/394 [00:00<00:00, 11585.74it/s]
+nli 32 / 3922
+nli 64 / 3922
+nli 96 / 3922
+nli 128 / 3922
+nli 160 / 3922
+nli 192 / 3922
+nli 224 / 3922
+nli 256 / 3922
+nli 288 / 3922
+nli 320 / 3922
+nli 352 / 3922
+nli 384 / 3922
+nli 416 / 3922
+nli 448 / 3922
+nli 480 / 3922
+nli 512 / 3922
+nli 544 / 3922
+nli 576 / 3922
+nli 608 / 3922
+nli 640 / 3922
+nli 672 / 3922
+nli 704 / 3922
+nli 736 / 3922
+nli 768 / 3922
+nli 800 / 3922
+nli 832 / 3922
+nli 864 / 3922
+nli 896 / 3922
+nli 928 / 3922
+nli 960 / 3922
+nli 992 / 3922
+nli 1024 / 3922
+nli 1056 / 3922
+nli 1088 / 3922
+nli 1120 / 3922
+nli 1152 / 3922
+nli 1184 / 3922
+nli 1216 / 3922
+nli 1248 / 3922
+nli 1280 / 3922
+nli 1312 / 3922
+nli 1344 / 3922
+nli 1376 / 3922
+nli 1408 / 3922
+nli 1440 / 3922
+nli 1472 / 3922
+nli 1504 / 3922
+nli 1536 / 3922
+nli 1568 / 3922
+nli 1600 / 3922
+nli 1632 / 3922
+nli 1664 / 3922
+nli 1696 / 3922
+nli 1728 / 3922
+nli 1760 / 3922
+nli 1792 / 3922
+nli 1824 / 3922
+nli 1856 / 3922
+nli 1888 / 3922
+nli 1920 / 3922
+nli 1952 / 3922
+nli 1984 / 3922
+nli 2016 / 3922
+nli 2048 / 3922
+nli 2080 / 3922
+nli 2112 / 3922
+nli 2144 / 3922
+nli 2176 / 3922
+nli 2208 / 3922
+nli 2240 / 3922
+nli 2272 / 3922
+nli 2304 / 3922
+nli 2336 / 3922
+nli 2368 / 3922
+nli 2400 / 3922
+nli 2432 / 3922
+nli 2464 / 3922
+nli 2496 / 3922
+nli 2528 / 3922
+nli 2560 / 3922
+nli 2592 / 3922
+nli 2624 / 3922
+nli 2656 / 3922
+nli 2688 / 3922
+nli 2720 / 3922
+nli 2752 / 3922
+nli 2784 / 3922
+nli 2816 / 3922
+nli 2848 / 3922
+nli 2880 / 3922
+nli 2912 / 3922
+nli 2944 / 3922
+nli 2976 / 3922
+nli 3008 / 3922
+nli 3040 / 3922
+nli 3072 / 3922
+nli 3104 / 3922
+nli 3136 / 3922
+nli 3168 / 3922
+nli 3200 / 3922
+nli 3232 / 3922
+nli 3264 / 3922
+nli 3296 / 3922
+nli 3328 / 3922
+nli 3360 / 3922
+nli 3392 / 3922
+nli 3424 / 3922
+nli 3456 / 3922
+nli 3488 / 3922
+nli 3520 / 3922
+nli 3552 / 3922
+nli 3584 / 3922
+nli 3616 / 3922
+nli 3648 / 3922
+nli 3680 / 3922
+nli 3712 / 3922
+nli 3744 / 3922
+nli 3776 / 3922
+nli 3808 / 3922
+nli 3840 / 3922
+nli 3872 / 3922
+nli 3904 / 3922
+nli 3922 / 3922
+{
+  "model": "MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli",
+  "revision": "b3546ea6b0346eb6f8d5d68b13c7dc6d0376b3d7",
+  "n": 3922,
+  "input_sha256": "ae1677e9b39f7d40b53caf30d93709715581c12fe645b45f167aee2010aee3f4",
+  "model_manifest_sha256": "2d6a74c15f55941fdfda29a827c384b62753ebe1c47b4728d4a0c64315f57b00",
+  "source_sha256": {
+    "run_nli.py": "c3ac12eff9a9c1c4cfb188c2dea29fff3188af8cd0c4a0cf680cdd7061c9bd4a",
+    "common.py": "0bc8dd4e48e38ef449c4c3ea0a4222943a38d7750948b53c99e61312a1ab5038"
+  },
+  "premise": "passage",
+  "hypothesis": "claim",
+  "max_length": 512,
+  "truncation": "only_first",
+  "batch_size": 32,
+  "dtype": "float16",
+  "device": "cuda",
+  "complete": true,
+  "python": "3.13.5",
+  "versions": {
+    "torch": "2.14.0",
+    "transformers": "5.22.2",
+    "tokenizers": "0.23.3"
+  },
+  "slurm_job_id": "25377828",
+  "hostname": "gh102.hpc.nyu.edu",
+  "gpu": "NVIDIA H200, 143771 MiB, 610.43.02",
+  "id2label": {
+    "0": "entailment",
+    "1": "neutral",
+    "2": "contradiction"
+  },
+  "load_seconds": 2.6461843650322407,
+  "predictions_sha256": "cc22f8502d5dba9d25fbe8af69951f3724528537be151a02c643a124371ea698",
+  "total_seconds": 8.44851100584492,
+  "generation_seconds": 5.802327138837427,
+  "truncated_pairs": 0
+}

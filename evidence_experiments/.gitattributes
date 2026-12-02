@@ -1,0 +1,7 @@
+inputs/** -text
+runs/** -text
+results/** -text
+exports/** -text
+logs/** -text
+*.csv whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+*.log -whitespace
