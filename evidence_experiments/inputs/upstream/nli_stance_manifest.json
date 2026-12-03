@@ -1,0 +1,15 @@
+{
+  "model": "MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli",
+  "revision": null,
+  "device": "cuda",
+  "pairs_total": 3349,
+  "pairs_annotated": 1694,
+  "retrieval_files": [
+    "bm25_top20.jsonl",
+    "dense_top20.jsonl"
+  ],
+  "k": 5,
+  "runtime_sec": 6.3,
+  "premise": "passage",
+  "hypothesis": "claim"
+}

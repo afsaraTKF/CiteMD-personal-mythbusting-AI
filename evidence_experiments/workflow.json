@@ -1,0 +1,6 @@
+{
+  "postprocess_job_id": "25379093",
+  "postprocess_dependency": "afterok:25377828",
+  "preflight_job_id": "25373980",
+  "note": "Inference job IDs are in jobs.json. The postprocessor evaluates completed inference stages, generates the reports, and records verification checks."
+}

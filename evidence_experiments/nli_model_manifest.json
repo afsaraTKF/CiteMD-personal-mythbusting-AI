@@ -1,0 +1,50 @@
+{
+  "model": "MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli",
+  "revision": "b3546ea6b0346eb6f8d5d68b13c7dc6d0376b3d7",
+  "local_path": "/scratch/atk331/CiteMD-personal-mythbusting-AI/evidence_experiments/local/nli/b3546ea6b0346eb6f8d5d68b13c7dc6d0376b3d7",
+  "files": [
+    {
+      "name": "added_tokens.json",
+      "size": 18,
+      "sha256": "cd0141b19e809eb963a8f8244fad72530233f729e1f6960d281e1fbb3537b2fb",
+      "upstream_lfs_sha256": null
+    },
+    {
+      "name": "config.json",
+      "size": 1056,
+      "sha256": "7f9d420b616691c5b575bab8839719aefbddc656d8e1316519414b097ce43e3d",
+      "upstream_lfs_sha256": null
+    },
+    {
+      "name": "model.safetensors",
+      "size": 870182606,
+      "sha256": "c03cd208bf920b4fbbb182a0535859a566e8acc3477d2b536bf87b769978524b",
+      "upstream_lfs_sha256": "c03cd208bf920b4fbbb182a0535859a566e8acc3477d2b536bf87b769978524b"
+    },
+    {
+      "name": "special_tokens_map.json",
+      "size": 156,
+      "sha256": "fcfbeb4e25cd37fb5b8030406394253b245230fd3b552750092bab7d24d827da",
+      "upstream_lfs_sha256": null
+    },
+    {
+      "name": "spm.model",
+      "size": 2464616,
+      "sha256": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd",
+      "upstream_lfs_sha256": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd"
+    },
+    {
+      "name": "tokenizer.json",
+      "size": 8648889,
+      "sha256": "7aa118770f066a74530d161c7d0b994d0629cc0ff3a0df213f184192773f960a",
+      "upstream_lfs_sha256": null
+    },
+    {
+      "name": "tokenizer_config.json",
+      "size": 395,
+      "sha256": "556a192d83e3edb45a09a6207095dd9295c3b2279062e5cc430feac4cb7a0817",
+      "upstream_lfs_sha256": null
+    }
+  ],
+  "note": "Pinned reproduction; not asserted to be the unknown revision behind Aayushi's original outputs."
+}

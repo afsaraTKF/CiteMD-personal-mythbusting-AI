@@ -1,5 +1,12 @@
 # CiteMD research experiments
 
+
+
+# UPDATE
+Please use the evidence_experiments folder as that extends the CiteMD baseline with experiments on retrieved evidence, conflicting passages, evidence-combination rules, and NLI checking. 
+The earlier knowledge-only baseline remains available as a historical comparison.
+
+# OLD
 Start with the [human-readable no-RAG baseline report](baseline/REPORT.md).
 It contains the actual Qwen/Qwen3.8-27B results on HealthVer test and SciFact dev,
 with overall scores, class breakdowns, runtime, and links to raw outputs and CSVs.

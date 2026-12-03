@@ -1,0 +1,34 @@
+test_annotated_reference_aggregation (test_integrity.IntegrityTests.test_annotated_reference_aggregation) ... ok
+test_conflict_is_not_majority (test_integrity.IntegrityTests.test_conflict_is_not_majority) ... ok
+test_decisive_subset_does_not_call_valid_abstention_a_format_error (test_integrity.IntegrityTests.test_decisive_subset_does_not_call_valid_abstention_a_format_error) ... ok
+test_frozen_inputs_and_counts (test_integrity.IntegrityTests.test_frozen_inputs_and_counts) ... ok
+test_gate_coverage_is_not_decisive_coverage (test_integrity.IntegrityTests.test_gate_coverage_is_not_decisive_coverage) ... ok
+test_invalid_and_missing_pairs_never_become_neutral (test_integrity.IntegrityTests.test_invalid_and_missing_pairs_never_become_neutral) ... ok
+test_invalid_outputs_count_as_errors (test_integrity.IntegrityTests.test_invalid_outputs_count_as_errors) ... ok
+test_matched_control_identical_system (test_integrity.IntegrityTests.test_matched_control_identical_system) ... ok
+test_no_label_or_metadata_leakage (test_integrity.IntegrityTests.test_no_label_or_metadata_leakage) ... ok
+test_paired_cluster_bootstrap_and_reference_validation (test_integrity.IntegrityTests.test_paired_cluster_bootstrap_and_reference_validation) ... ok
+test_parser_rejects_nonfinite_and_boolean_confidence (test_integrity.IntegrityTests.test_parser_rejects_nonfinite_and_boolean_confidence) ... ok
+test_reasoning_cannot_override_final_answer (test_integrity.IntegrityTests.test_reasoning_cannot_override_final_answer) ... ok
+test_rules_match_upstream_on_valid_inputs (test_integrity.IntegrityTests.test_rules_match_upstream_on_valid_inputs) ... ok
+test_thinking_ablation_exact_sampling_and_messages (test_integrity.IntegrityTests.test_thinking_ablation_exact_sampling_and_messages) ... ok
+test_truncated_prefix_is_invalid (test_integrity.IntegrityTests.test_truncated_prefix_is_invalid) ... ok
+test_unshown_citations_are_a_separate_grounding_error (test_integrity.IntegrityTests.test_unshown_citations_are_a_separate_grounding_error) ... ok
+test_complete_analysis_report_and_independent_audit_in_temporary_directory (test_pipeline.PipelineIntegrationTest.test_complete_analysis_report_and_independent_audit_in_temporary_directory) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 5.189s
+
+OK
+All complete runs evaluated; exports and review packets created.
+Human report, section updates and detailed breakdowns generated from complete runs.
+JobID|JobName|State|ExitCode|ElapsedRaw|AllocTRES
+25373980|citemd_evidence_check|COMPLETED|0:0|49|billing=8,cpu=8,mem=32G,node=1
+25377626|citemd_evidence|COMPLETED|0:0|603|billing=8,cpu=8,gres/gpu=1,mem=96G,node=1
+25377825|citemd_stance|COMPLETED|0:0|953|billing=8,cpu=8,gres/gpu=1,mem=96G,node=1
+25377826|citemd_noise|COMPLETED|0:0|425|billing=8,cpu=8,gres/gpu=1,mem=96G,node=1
+25377827|citemd_ablation|COMPLETED|0:0|443|billing=8,cpu=8,gres/gpu=1,mem=96G,node=1
+25377828|citemd_nli|COMPLETED|0:0|36|billing=8,cpu=8,gres/gpu=1,mem=96G,node=1
+25379093|citemd_analysis|RUNNING|0:0|9|billing=2,cpu=2,mem=8G,node=1
+
+VERIFIED: {'rag': {'n': 920, 'invalid': 0, 'job_id': '25377626'}, 'stance': {'n': 3922, 'invalid': 0, 'job_id': '25377825'}, 'noise': {'n': 619, 'invalid': 1, 'job_id': '25377826'}, 'ablation': {'n': 530, 'invalid': 1, 'job_id': '25377827'}, 'nli': {'n': 3922, 'invalid': 0, 'job_id': '25377828'}} ; independently recomputed metric tables: 159

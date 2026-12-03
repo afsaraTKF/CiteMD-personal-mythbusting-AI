@@ -1,0 +1,57 @@
+{
+  "stage": "rag",
+  "protocol": "evidence_v1",
+  "model": "Qwen/Qwen3.8-27B",
+  "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "input_sha256": "f36337755258cf638d514c04f7ae31f203f0a85db6503f0a547b6c2c0b863db9",
+  "freeze_sha256": "3bd69bc0d334982d470693dc4da8e171d87b8f6dde5ff715ae05ec201f90ec68",
+  "source_sha256": {
+    "run.py": "4707e07cbd8f52467bcc47aea9ddfbcaa059acd714862130c90081c20521c20e",
+    "common.py": "0bc8dd4e48e38ef449c4c3ea0a4222943a38d7750948b53c99e61312a1ab5038"
+  },
+  "sampling": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": -1,
+    "max_tokens": 512,
+    "seed": 42,
+    "repetition_penalty": 1.0,
+    "presence_penalty": 0.0
+  },
+  "template_kwargs": {
+    "enable_thinking": false
+  },
+  "prompt_bundle_sha256": "f162a14425f3066e0b02dd8d5ea779639949a449cb4b686e5746462d61cc9045",
+  "n": 920,
+  "max_input_tokens": 1255,
+  "batch_size": 16,
+  "max_model_len": 8192,
+  "dtype": "bfloat16",
+  "quantization": null,
+  "tensor_parallel_size": 1,
+  "enforce_eager": true,
+  "gpu_memory_utilization": 0.85,
+  "language_model_only": true,
+  "enable_prefix_caching": true,
+  "gdn_prefill_backend": "triton",
+  "sampler_backend": "pytorch",
+  "python": "3.13.5",
+  "versions": {
+    "vllm": "0.34.0",
+    "torch": "2.14.0",
+    "transformers": "5.22.2",
+    "tokenizers": "0.23.3"
+  },
+  "hostname": "gh103.hpc.nyu.edu",
+  "gpu": "NVIDIA H200, 143771 MiB, 610.43.02",
+  "git_commit": "e4bbb253191f23dcb2b5f09087ac3f9edaa23799",
+  "slurm_job_id": "25377626",
+  "complete": true,
+  "resume_history": [],
+  "load_seconds": 146.78551979293115,
+  "generation_seconds": 406.24844894115813,
+  "predictions_sha256": "b2f246ad58ea7b44bd301a540b4ec0d8d828ea28be87095e24c993e09bffe3f1",
+  "total_seconds": 553.0383581737988,
+  "prompts_sha256": "a6d1a3ed97b46d2c9c45f96561c121d11cd57987e7332b6a3f5e21d8a21f95eb",
+  "invalid_outputs": 0
+}
