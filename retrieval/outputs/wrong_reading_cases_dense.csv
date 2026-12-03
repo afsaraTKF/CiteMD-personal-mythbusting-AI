@@ -1,0 +1,87 @@
+cid,claim_label,rag_pred,claim
+C0000,Conflicting,Refuted,5G caused the coronavirus outbreak
+C0002,Conflicting,Supported,A headache is a potential symptom of COVID-19.
+C0006,Refuted,Insufficient,"A study of COVID-19 patients in the Netherlands did not find the disease to be associated with cytokine storm, as previously suggested."
+C0009,Supported,Insufficient,"Although smoking is the most common way to use marijuana, some people bake it into a brownie or other food. Eating pot might spare you the lung effects of this drug, but that doesn't mean it's safe."
+C0014,Conflicting,Supported,"Based on currently available information, WHO does not recommend against the use of of ibuprofen."
+C0019,Supported,Insufficient,COVID-19 and kids: What can happen when children get the coronavirus. A rare but sometimes deadly syndrome poses extra risk for COVID's youngest victims.
+C0020,Conflicting,Supported,"COVID-19 can survive on surfaces, like a tabletop"
+C0027,Supported,Refuted,Can apple cider vinegar prevent the coronavirus? Nothing can really prevent the corona virus (COVid-19) all that authorities can do is slow it down which is why such tough measures are being enforced in some countries.
+C0028,Conflicting,Supported,Can coronavirus spread through food or packaging? No Absolutely not
+C0029,Conflicting,Refuted,Cats may be able to spread coronavirus to humans despite showing no symptoms
+C0031,Conflicting,Supported,Cloth face coverings are most likely to reduce the spread of the COVID-19 virus when they are widely used by people in public settings
+C0032,Supported,Insufficient,"College students, many of whom are already stressed, reported an increase in depression and anxiety during the initial outbreak."
+C0039,Supported,Refuted,"Covid-19 hits the old hardest, and young people do not die from it"
+C0045,Refuted,Supported,"Dogs May Not Spread Covid-19, but Cats Can Pass It to Each Other"
+C0046,Conflicting,Supported,Dogs can test positive for the virus.
+C0053,Conflicting,Insufficient,Evidence is currently lacking and it is too early to make robust conclusions on any link between use of angiotensin-converting enzyme (ACE) inhibitors and angiotensin II type-I receptor blockers with risk or severity of novel coronavirus disease 2019 (COVID-19) infection.
+C0054,Conflicting,Insufficient,Exposing yourself to the sun or to temperatures higher than 25C degrees does not prevent the coronavirus disease (COVID-19).
+C0056,Conflicting,Supported,Ferrets can catch the coronavirus and might give it to other ferrets. But poultry and pigs don't appear to be at risk.
+C0061,Insufficient,Supported,"Green tea: Green tea is an excellent source of antiviral and anti-inflammatory catechins, notably, one called epigallocatechin gallate, or EGCG."
+C0062,Supported,Insufficient,"Hand washing with soap and water and scrubbing for at least 20 seconds is recommended, but a hand sanitizer that contains at least 60% alcohol is the best alternative"
+C0067,Conflicting,Insufficient,"How long does Coronavirus last on surfaces? And which disinfectants are most effective at cleaning them? Those two questions are important not only for healthcare centrers but any public place with a lot of activity - locations where you'll frequently touch surfaces such as door handles with your hands. You might then potentially infect yourself by touching your face, which happens more often than you think."
+C0069,Conflicting,Refuted,Hydroxychloroquine is an Effective Treatment for COVID-19
+C0070,Conflicting,Refuted,Hypothesis: Angiotensin-converting enzyme inhibitors and angiotensin receptor blockers may increase the risk of severe COVID-19
+C0072,Refuted,Insufficient,"If Fever Helps Fight Infection, Should I Avoid Fever-Reducing Drugs"
+C0076,Supported,Insufficient,In one study it was found that 100% of ICU COVID-19 patients less than 75 years old had vitamin D insufficiency.
+C0083,Supported,Refuted,"It is correct to call the virus that causes COVID-19, SARS."
+C0086,Conflicting,Refuted,"Many mammals around the world could have a role in spreading the disease, including dogs and cats."
+C0087,Insufficient,Supported,"Many readers have written in to ask whether ibuprofen or other non-steroidal anti-inflammatory drugs, or NSAIDs, can worsen COVID-19, the disease caused by the novel coronavirus."
+C0092,Conflicting,Insufficient,N95 masks are better than clothe masks
+C0096,Conflicting,Supported,"No experts are remotely advocating for people to take up smoking to prevent COVID-19, but some researchers have theorized nicotine may be playing some role in keeping the virus at bay"
+C0097,Conflicting,Supported,"No, garlic doesn't cure coronavirus."
+C0105,Conflicting,Supported,People with Diabetes May Have Higher Risk for COVID-19
+C0106,Conflicting,Refuted,People with diabetes have not a higher risk for complications from coronavirus
+C0108,Conflicting,Refuted,Pets can Spread Coronavirus (COVID-19) to People
+C0115,Conflicting,Refuted,"Scientists believe cannabis could help prevent, treat coronavirus"
+C0117,Conflicting,Insufficient,Severe COVID-19 outcomes decreases as the pandemic progressed from winter to the warmer months
+C0119,Refuted,Insufficient,"So, COVID is killed by heat. That is why our bodies create fever to fight it off. When you take Tylenol or advil it takes away your fever and allows COVID its ideal environment. If you get COVID allow your fever to remain as long as it is not over 103-104 this is your body fighting the virus."
+C0120,Refuted,Insufficient,"Some herbal medicine advocates believe that the combination of garlic, ginger and some herbs can cure Coronavirus."
+C0122,Supported,Insufficient,Supplementation is unlikely to show an effect in people whose vitamin C levels are already high
+C0123,Conflicting,Supported,Supplements and products unlikely to help with coronavirus and could be dangerous
+C0124,Refuted,Conflicting,Surgical Masks Stop Transmission Of COVID-19 From Symptomatic People
+C0130,Conflicting,Insufficient,The coronavirus came from the local wet market in China
+C0133,Conflicting,Insufficient,"The high temperature and low relative humidity lead to high evaporation rates of saliva-contaminated droplets, thus significantly reducing the coronavirus viability"
+C0135,Conflicting,Supported,"The main warning signs of COVID-19, the disease caused by the new coronavirus, are fever, fatigue, and a dry cough."
+C0136,Supported,Insufficient,The most effective way to protect yourself against the new coronavirus is by frequently cleaning your hands with alcohol-based hand
+C0140,Conflicting,Insufficient,"The overall risk of dying in the hospital from COVID-19 among people with T1D is very low, however, one study found that this risk is higher for people with T1D (3.5 times higher) compared to people without diabetes."
+C0141,Supported,Insufficient,The researchers also ranked face mask material from most to least effective in their testing.
+C0143,Insufficient,Supported,There are an urgent need for antivirals to treat the newly emerged SARS-CoV-2.
+C0144,Supported,Conflicting,"There is also evidence that smokers in hospital who have coronavirus are at a higher risk than non-smokers of severe illness and death. While it's important to prevent getting COVID-19 in the first place, it's also essential that we do all we can to keep our lungs healthy to avoid the worst affects of the disease."
+C0151,Supported,Insufficient,Tobacco kills more than 8 million people globally every year. More than 7 million of these deaths are from direct tobacco use and around 1.2 million are due to non-smokers being exposed to second-hand smoke.
+C0153,Conflicting,Supported,Ultraviolet lamps kill the COVID-19 virus.
+C0155,Supported,Refuted,"Unfortunately, to date, no vaccines or antiviral drugs have been approved for the treatment of SARS-CoV-2 infection by regulatory agencies."
+C0156,Conflicting,Insufficient,VITAMIN D HEALTHY LEVELS decrease COVID-19 MORTALITY RATES
+C0158,Supported,Insufficient,Vinegar can kill microorganisms such as bacteria and viruses and treat yeast infections.
+C0161,Conflicting,Supported,Vitamin D Supplementation Could Reduce Risk of Influenza and COVID-19 Infections and Deaths
+C0163,Conflicting,Insufficient,Vitamins and Minerals Help Fight Coronavirus
+C0165,Supported,Refuted,Wearing a surgical face mask probably won't keep you from getting sick
+C0167,Supported,Insufficient,"While there are a lot of unknowns with the novel virus, there's no evidence of COVID-19 transmitting through food or packaging, according to the Food and Drug Administration."
+C0168,Conflicting,Insufficient,"While there is very limited data (and none specific for COVID-19), the following cocktail may have a role in the prevention/mitigation of COVID-19 disease. Vitamin C 500 mg BID and Quercetin 250 mg daily Zinc 75-100 mg/day"
+C0169,Conflicting,Supported,Will Garlic Water Cure Coronavirus? No
+C0170,Conflicting,Refuted,"Yes, 5G radiation causes Covid-19"
+C0177,Refuted,Supported,clinical trials are needed to determine if endogenously created vitamin D could be effective for the prevention and treatment of COVID-19
+C0180,Conflicting,Insufficient,coronavirus will not go away on its own in warmer weather
+C0183,Conflicting,Supported,covid-19 patients taking hydroxychloroquine do not benefit
+C0185,Conflicting,Supported,dexamethasone reduced death rates
+C0186,Conflicting,Supported,diabetes significantly increases coronavirus sufferers risk of dying
+C0187,Supported,Insufficient,"drugs (Anti-inflammatory drugs, which includes steroids such as prednisone and non-steroidal drugs like ibuprofen) are helpful for symptomatic treatment only and are not a cure. By decreasing inflammation, they can decrease pain, swelling, redness and other symptoms that may be associated with inflammation."
+C0188,Refuted,Supported,fever is beneficial to the body's natural immune response to fight covid-19;
+C0190,Conflicting,Supported,he virus that causes coronavirus disease 2019 (COVID-19) is stable for several hours to days in aerosols and on surfaces
+C0191,Conflicting,Supported,headaches are rarely the sole symptom present in a coronavirus patient.
+C0196,Conflicting,Insufficient,"it is ""significantly"" improving oronavirus patients symptoms when traiting them with Vitamin C."
+C0197,Conflicting,Refuted,it is safe take Advil to bring down your temperature caused by covid-19
+C0201,Refuted,Supported,masks protect you as the wearer and protects others
+C0206,Refuted,Conflicting,smokers have a very much lower probability of developing symptomatic or severe SARA-CoV-2 [COVID-19] infection as compared to the general population
+C0207,Conflicting,Refuted,"taking medication to lower fever, such as paracetamol (tylenol) and ibuprofen (advil) worsen COVID-19"
+C0208,Conflicting,Supported,the Covid-19 coronavirus can stay on various surfaces for a while
+C0209,Conflicting,Supported,the mechanism behind the protective effects of smoking could be found in nicotine
+C0211,Conflicting,Supported,the risk of animals spreading COVID-19 to people is considered to be low.
+C0212,Conflicting,Refuted,the risk of pets spreading Covid-19 to humans is considered 'medium'
+C0214,Conflicting,Supported,the virus can stay on surfaces long enough to be a source of transmission
+C0216,Conflicting,Refuted,"the warmer weather will slow the spread of SARS-CoV-2, the novel coronavirus that causes COVID-19"
+C0217,Conflicting,Refuted,there are few novel sars-cov-2 cases in malaria countries because of the use of the antimalarial drug hydroxychloroquine.
+C0218,Conflicting,Supported,there is no clear evidence that using ibuprofen to treat symptoms such as a high temperature can make coronavirus (covid-19) worse
+C0220,Refuted,Conflicting,there is no link between vitamin D concentrations and risk of COVID-19 infection.
+C0221,Conflicting,Supported,there is no scientific evidence establishing a link between ibuprofen and worsening of covid-19
+C0225,Conflicting,Supported,"vitamin D might help protect against becoming infected with, and developing serious symptoms of, COVID-19"
